@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>프로젝트 — WOO HEEWON</title>
+  <meta name="claude:search" content="Project detail page of a design portfolio. Shows one artwork uncropped on a light gray stage with its title, type and a short description; click the image to view it full screen." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-detail">
+
+  <header class="site-header is-solid" id="siteHeader">
+    <a class="logo" href="index.html">WOOHEEWON</a>
+    <nav class="nav">
+      <a href="about.html">About</a>
+      <a href="index.html#work" class="is-active">Work</a>
+    </nav>
+  </header>
+
+  <!-- 내용은 js/detail.js 가 js/data.js 를 읽어서 채움 -->
+  <main id="detail"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <p class="footer-name">WOO HEEWON</p>
+        <a class="footer-mail" href="mailto:haikechi@gmail.com">haikechi@gmail.com</a>
+        <p class="footer-copy">© 2026 WOOHEEWON. All rights reserved.</p>
+      </div>
+      <ul class="footer-sns">
+        <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Behance</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Notion</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WOO HEEWON — Portfolio</title>
+  <meta name="claude:search" content="Personal design portfolio of WOO HEEWON. A soft pastel gradient header leads into a two-column grid of illustration, poster and photo work; each thumbnail opens a detail page with the full artwork. A minimal gallery-style portfolio website." />
+  <meta name="description" content="WOO HEEWON 디자인 포트폴리오" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-home">
+
+  <!-- 헤더: 히어로 위에 투명하게 떠 있다가 스크롤하면 흰 배경으로 바뀜 -->
+  <header class="site-header" id="siteHeader">
+    <a class="logo" href="index.html">WOOHEEWON</a>
+    <nav class="nav">
+      <a href="about.html">About</a>
+      <a href="#work">Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <h1 class="hero-title">PORTFOLIO</h1>
+      </div>
+    </section>
+
+    <!-- WORK : 작업 목록 (두 칸 그리드) -->
+    <section class="section" id="work">
+      <div class="section-head">
+        <h2 class="section-title">WORK</h2>
+      </div>
+      <div class="project-list" id="projectList"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <p class="footer-name">WOO HEEWON</p>
+        <a class="footer-mail" href="mailto:haikechi@gmail.com">haikechi@gmail.com</a>
+        <p class="footer-copy">© 2026 WOOHEEWON. All rights reserved.</p>
+      </div>
+      <ul class="footer-sns">
+        <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Behance</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Notion</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

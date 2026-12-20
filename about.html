@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — WOO HEEWON</title>
+  <meta name="claude:search" content="About page of a design portfolio: a profile photo, name, base, focus and email, then a three-column list of education, experience and awards, and a contact button." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-about about-b">
+
+  <header class="site-header is-solid" id="siteHeader">
+    <a class="logo" href="index.html">WOOHEEWON</a>
+    <nav class="nav">
+      <a href="about.html" class="is-active">About</a>
+      <a href="index.html#work">Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ① 페이지 제목 -->
+    <section class="container b-hero b-hero--plain">
+      <p class="about-eyebrow">ABOUT — WOO HEEWON</p>
+    </section>
+
+    <!-- ② 프로필 사진 -->
+    <section class="container">
+      <div class="media b-photo b-photo--portrait is-empty" aria-label="프로필 사진 자리">
+        <!-- 사진을 넣으려면 아래 주석을 풀고 위 div 의 is-empty 를 지우세요 -->
+        <!-- <img src="images/profile.jpg" alt="WOO HEEWON" /> -->
+        <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+      </div>
+    </section>
+
+    <!-- ③ 프로필 정보 -->
+    <section class="container b-profile b-profile--solo">
+      <dl class="b-facts">
+        <div><dt>Name</dt><dd>WOO HEEWON</dd></div>
+        <div><dt>Based in</dt><dd>SEOUL</dd></div>
+        <div><dt>Focus</dt><dd>DESIGN</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:haikechi@gmail.com">haikechi@gmail.com</a></dd></div>
+      </dl>
+    </section>
+
+    <!-- ④ 이력: 항목을 늘리려면 <li> 한 줄을 복사해요 -->
+    <section class="container b-cv">
+      <div class="b-col">
+        <h2 class="b-col-title">Education</h2>
+        <ul>
+          <li><span>2023 —</span>한경국립대학교 / 시각미디어디자인학과</li>
+        </ul>
+      </div>
+      <div class="b-col">
+        <h2 class="b-col-title">Experience</h2>
+        <ul>
+          <li><span>2026</span>작업한 일</li>
+          <li><span>2025</span>작업한 일</li>
+        </ul>
+      </div>
+      <div class="b-col">
+        <h2 class="b-col-title">Awards &amp; Exhibitions</h2>
+        <ul>
+          <li><span>2026</span>수상 · 전시 이름</li>
+          <li><span>2025</span>수상 · 전시 이름</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ⑤ 연락처 -->
+    <section class="b-contact">
+      <p class="b-contact-lead">작업 문의와 협업 제안</p>
+      <a class="b-contact-mail" href="mailto:haikechi@gmail.com">haikechi@gmail.com <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <p class="footer-name">WOO HEEWON</p>
+        <a class="footer-mail" href="mailto:haikechi@gmail.com">haikechi@gmail.com</a>
+        <p class="footer-copy">© 2026 WOOHEEWON. All rights reserved.</p>
+      </div>
+      <ul class="footer-sns">
+        <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Behance</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Notion</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+</body>
+</html>

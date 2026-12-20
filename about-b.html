@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — WOO HEEWON</title>
+  <meta name="claude:search" content="Alternative about page of a design portfolio: a large opening statement, a wide photo, profile facts with a bio, a three-column CV and a contact button." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<!-- About B안: 큰 문장으로 시작하는 타이포 중심 구성 -->
+<body class="page-about about-b">
+
+  <header class="site-header is-solid" id="siteHeader">
+    <a class="logo" href="index.html">WOOHEEWON</a>
+    <nav class="nav">
+      <a href="about-b.html" class="is-active">About</a>
+      <a href="index.html#work">Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ① 큰 문장 -->
+    <section class="container b-hero">
+      <p class="about-eyebrow">ABOUT — WOO HEEWON</p>
+      <h1 class="b-statement">
+        나를 한 문장으로 소개하는 자리입니다.<br />
+        <span class="b-muted">무엇을, 어떤 방식으로 디자인하는지 적어주세요.</span>
+      </h1>
+    </section>
+
+    <!-- ② 가로로 넓은 사진 -->
+    <section class="container">
+      <div class="media b-photo is-empty" aria-label="프로필 · 작업 사진 자리">
+        <!-- 사진을 넣으려면 아래 주석을 풀고 위 div 의 is-empty 를 지우세요 -->
+        <!-- <img src="images/profile-wide.jpg" alt="WOO HEEWON" /> -->
+        <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+      </div>
+    </section>
+
+    <!-- ③ 프로필 정보 + 소개글 -->
+    <section class="container b-profile">
+      <dl class="b-facts">
+        <div><dt>Name</dt><dd>WOO HEEWON</dd></div>
+        <div><dt>Based in</dt><dd>지역을 입력하세요</dd></div>
+        <div><dt>Focus</dt><dd>분야를 입력하세요</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:@email.com">@email.com</a></dd></div>
+      </dl>
+      <div class="b-bio">
+        <p>
+          어떤 디자인을 하는 사람인지, 무엇에 관심이 있고 어떤 방식으로 작업하는지 소개하는 영역입니다.
+          작업을 대하는 태도나 중요하게 생각하는 가치를 적어주세요.
+        </p>
+        <p>
+          두 번째 문단에는 앞으로 해보고 싶은 일이나 함께 일하고 싶은 방향을 짧게 덧붙이면 좋습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ④ 이력: 세 칸 나란히 -->
+    <section class="container b-cv">
+      <div class="b-col">
+        <h2 class="b-col-title">Education</h2>
+        <ul>
+          <li><span>2023 —</span>학교 / 학과 이름</li>
+        </ul>
+      </div>
+      <div class="b-col">
+        <h2 class="b-col-title">Experience</h2>
+        <ul>
+          <li><span>2026</span>회사 · 기관 — 담당한 일</li>
+          <li><span>2025</span>회사 · 기관 — 담당한 일</li>
+        </ul>
+      </div>
+      <div class="b-col">
+        <h2 class="b-col-title">Awards &amp; Exhibitions</h2>
+        <ul>
+          <li><span>2026</span>수상 · 전시 이름</li>
+          <li><span>2025</span>수상 · 전시 이름</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container b-skills">
+      <h2 class="b-col-title">Tools</h2>
+      <p class="b-skill-line">Figma · Illustrator · Photoshop · After Effects · Rhino · HTML / CSS</p>
+    </section>
+
+    <!-- ⑤ 연락처: 가운데 큰 버튼 -->
+    <section class="b-contact">
+      <p class="b-contact-lead">함께 작업하고 싶다면 편하게 연락주세요</p>
+      <a class="b-contact-mail" href="mailto:@email.com">@email.com <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <p class="footer-name">WOO HEEWON</p>
+        <a class="footer-mail" href="mailto:haikechi@gmail.com">haikechi@gmail.com</a>
+        <p class="footer-copy">© 2026 WOOHEEWON. All rights reserved.</p>
+      </div>
+      <ul class="footer-sns">
+        <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Behance</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Notion</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+</body>
+</html>
